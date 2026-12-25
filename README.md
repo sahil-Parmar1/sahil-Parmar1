@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Sahil Parmar
 
-### 🚀 Flutter Developer | Mobile App Developer | MCA Student
+### 🚀 Flutter Developer | Mobile App Developer 
 
 ![Mario Working](./mario-working.gif)
 
