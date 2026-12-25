@@ -1,6 +1,8 @@
 # 👋 Hey, I'm Sahil Parmar
 
-### 🚀 Flutter Developer | Mobile App Developer 
+### 🚀 Flutter Developer | Mobile App Developer | MCA Student
+
+![Mario Working](./mario-working.gif)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=sahil-Parmar1&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge)](https://github.com/sahil-Parmar1)
 [![GitHub Followers](https://img.shields.io/github/followers/sahil-Parmar1?style=for-the-badge&color=blue)](https://github.com/sahil-Parmar1?tab=followers)
@@ -13,40 +15,43 @@ I'm a Flutter Developer passionate about building beautiful, responsive, and sca
 
 - 📱 Focused on **Flutter & Dart** development.
 - 🔥 Working with Firebase, REST APIs, and state management.
+- 🔄 Familiar with Provider and Riverpod.
 - ⚡ Interested in real-time applications and backend integration.
 - 🎵 Published a Music Player application on Indus Appstore.
 - 🎓 MCA Student passionate about software engineering.
-- 🌱 Currently improving my Flutter architecture and development skills.
-
-> "Build things that solve real problems, not just things that look good."
+- 🌱 Continuously improving my Flutter architecture and development skills.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Languages and Tools
 
-**📱 Mobile Development**
+### 📱 Mobile Development
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+| Flutter | Dart | Firebase |
+|:---:|:---:|:---:|
+| ![Flutter](https://skillicons.dev/icons?i=flutter) | ![Dart](https://skillicons.dev/icons?i=dart) | ![Firebase](https://skillicons.dev/icons?i=firebase) |
 
-**🔄 State Management**
+### 🔄 State Management
 
-![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-00A6A6?style=for-the-badge&logo=dart&logoColor=white)
+| Provider | Riverpod |
+|:---:|:---:|
+| ![Provider](https://skillicons.dev/icons?i=flutter) | ![Riverpod](https://skillicons.dev/icons?i=dart) |
 
-**⚙️ Backend & Database**
+### 🗄️ Database & Storage
 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+| MySQL | Hive |
+|:---:|:---:|
+| ![MySQL](https://skillicons.dev/icons?i=mysql) | ![Hive](https://img.shields.io/badge/Hive-FFB300?style=for-the-badge&logo=hive&logoColor=white) |
 
-**🔧 Tools & Technologies**
+### 🛠️ Development Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+| Android Studio | VS Code | Git | GitHub |
+|:---:|:---:|:---:|:---:|
+| ![Android Studio](https://skillicons.dev/icons?i=androidstudio) | ![VS Code](https://skillicons.dev/icons?i=vscode) | ![Git](https://skillicons.dev/icons?i=git) | ![GitHub](https://skillicons.dev/icons?i=github) |
+
+| Postman | Figma |
+|:---:|:---:|
+| ![Postman](https://skillicons.dev/icons?i=postman) | ![Figma](https://skillicons.dev/icons?i=figma) |
 
 ---
 
